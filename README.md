@@ -2,7 +2,7 @@
 
 给自己做修仙桌面时，发现文件夹图标一个个换太麻烦，就做了这个小工具。免费分享给喜欢折腾桌面的朋友。
 
-## [⬇️ 点击下载（Mac + Windows）](https://github.com/rmbemily/jiuye-icon-tool/releases/latest/download/Jiuye-Icon-Tool-Mac-Windows.zip)
+## [⬇️ 点击下载（Mac + Windows）](https://github.com/9ye-lab/jiuye-icon-tool/releases/latest/download/Jiuye-Icon-Tool-Mac-Windows.zip)
 
 一个 ZIP 同时包含两种版本，下载后完整解压，保留自己需要的版本即可。不需要注册 GitHub 账号。
 
